@@ -1,6 +1,6 @@
 const express = require("express");
 const router = express.Router();
-const {body, validationResult } = require ("express-validator")
+ 
  
  
 router.get("/", (req, res)=>{
@@ -33,6 +33,7 @@ router.post("/login", (req, res)=>{
 // rota post /cadastro -> exibir os dados enviados em uma página
 router.post("/cadastro", (req, res)=>{
  
+     
     //recuperar dados do formuário (req.body.NOME_DO_ELEMENTO)
     let nome = req.body.nome
     let email = req.body.email
@@ -62,3 +63,4 @@ router.get("/perfil", (req, res)=>{
  
  
 module.exports = router;
+ 
